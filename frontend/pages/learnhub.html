@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LearnHub | Tutoring and exam preparation</title>
+<title>LearnHub.</title>
     <meta name="description" content="One-on-one tutoring, assignment help and exam preparation for learners and students.">
 <link rel="stylesheet" href="/static/styles.css">
 </head>
@@ -12,7 +12,7 @@
     <main>
         <header class="site-header">
             <div class="wrap">
-                <a class="brand" href="/learnhub">LearnHub</a>
+                <a class="brand" href="/learnhub">LearnHub.</a>
                 <nav class="site-nav" aria-label="Main">
                     <a class="hide-sm" href="/">Devant</a>
                     <a class="hide-sm" href="/learnhub#why">Why LearnHub</a>
@@ -34,8 +34,8 @@
                         <a class="btn secondary" href="#contact">Ask a question</a>
                     </div>
                     <ul class="ticks">
-                        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>One-on-one sessions</li>
-                        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Flexible evening hours</li>
+                        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>One-on-one | group sessions</li>
+                        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Flexible hours</li>
                         <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg>Weekends available</li>
                     </ul>
                 </div>
@@ -63,7 +63,7 @@
             <div class="wrap">
                 <div class="section-head center">
                     <p class="eyebrow">Reviews</p>
-                    <h2>What our learners say</h2>
+                    <h2>What our learners | parents say</h2>
                     <p>Messages from parents and guardians, shared with permission.</p>
                 </div>
                 <div class="reviews">
@@ -77,6 +77,44 @@
             </div>
         </section>
 
+        <!-- EstimateNumber of students, number of subjects, grade/ level, Number of Lessons -->
+        <section class="estimate">
+            <div class="wrap">
+                <div class="section-head center">
+                    <p class="eyebrow">Estimate</p>
+                    <h2>How much will it cost?</h2>
+                    <p>We charge per session, per subject, with no hidden fees. The total depends on the number of sessions you need.</p>
+                </div>
+                <div class="estimate-grid">
+                    <div class="card">
+
+                        <h3>Number of Student(s)</h3>
+                        <input id="nostudents" type="number" required><br><br>
+
+                        <h3>Number of Subjects</h3>
+                        <input id="nosubjects" type="number" required><br><br>
+
+                        <h3>Grade or Level</h3>
+                        <select id="grade" required>
+                            <option value="" selected disabled>Choose one</option>
+                            <option value="Grade 8 - Grade 9">Grade 8 - Grade 9</option>
+                            <option value="Grade 10 - Grade 12">Grade 10 - Grade 12</option>
+                            <option value="Undergraduate">Undergraduate</option>
+                        </select><br><br>
+
+                        <h3>Number of sessions</h3>
+                        <input id="nosession" type="number" required><br><br>
+
+                        <h3>Estimated cost:</h3><p class="cost" id="estimate-cost" role="alert"></p>
+
+                        <button class="btn block" type="submit" id="estimate-btn">
+                            Calculate
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <section class="band">
             <div class="wrap">
                 <h2>Ready to start learning?</h2>
@@ -85,6 +123,7 @@
             </div>
         </section>
 
+        <!-- CONTACT FORM -->
         <section id="contact" class="white">
             <div class="wrap">
                 <div class="section-head">
@@ -115,7 +154,7 @@
         <footer class="site-footer">
             <div class="wrap">
                 <a class="brand" href="/learnhub">LearnHub</a>
-                <span>&copy; 2026 Devant Technologies (Pty) Ltd. <br> LearnHub is a Devant brand.</span>
+                <span>&copy; 2026 Devant Technologies (Pty) Ltd. LearnHub is a Devant brand.</span>
                 <span><a href="/">Devant</a> &middot; <a href="/privacy">Privacy policy</a> &middot; <a href="/terms">Terms</a></span>
             </div>
         </footer>

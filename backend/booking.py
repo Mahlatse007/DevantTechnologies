@@ -31,7 +31,7 @@ def iso(dt: datetime) -> str:
 
 
 def short_name(first: str, last: str) -> str:
-    return f"{first} {last[:1]}."   # "Thandi M." keeps surnames private
+    return f"{first} {last[:1]}."   # keeps surnames private
 
 
 # ---------- input ----------
