@@ -28,3 +28,7 @@ __pycache__/
 .pytest_cache/
 .idea/
 *.sqlite3
+
+#Firebase service account
+.serviceAccount
+serviceAccount.json

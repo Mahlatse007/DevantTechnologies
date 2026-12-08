@@ -59,3 +59,23 @@ class ContactIn(_Base):
     email: EmailStr
     message: str = Field(min_length=5, max_length=2000)
     website: str = ""  # honeypot: real visitors never fill this in
+
+
+class ForgotIn(_Base):
+    email: EmailStr
+    @field_validator("email")
+    @classmethod
+    def lower_email(cls, v): return v.lower()
+
+class ResetIn(_Base):
+    token: str = Field(min_length=20, max_length=100)
+    password: str = Field(min_length=10, max_length=72)
+    @field_validator("password")
+    @classmethod
+    def strong(cls, v):
+        if len(v.encode()) > 72 or not (re.search(r"[A-Za-z]", v) and re.search(r"\d", v)):
+            raise ValueError("Weak password")
+        return v
+
+class FirebaseIn(_Base):
+    id_token: str = Field(min_length=20, max_length=5000)

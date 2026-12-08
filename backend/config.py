@@ -27,3 +27,9 @@ if not DATABASE_URL:
 
 SESSION_COOKIE = "session"
 SESSION_HOURS = 8
+
+APP_URL = os.getenv("APP_URL", "http://127.0.0.1:8000")
+SMTP_HOST = os.getenv("SMTP_HOST", ""); SMTP_PORT = int(os.getenv("SMTP_PORT", "587"))
+SMTP_USER = os.getenv("SMTP_USER", ""); SMTP_PASS = os.getenv("SMTP_PASS", "")
+MAIL_FROM = os.getenv("MAIL_FROM", "mahlatsemakgati72@gmail.com")
+FIREBASE_CREDENTIALS = os.getenv("FIREBASE_CREDENTIALS", "serviceAccount.json")

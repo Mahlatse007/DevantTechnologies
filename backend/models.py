@@ -5,11 +5,14 @@ from sqlalchemy import (
 
 from sqlalchemy import (
     Boolean, Column, DateTime, ForeignKey, Integer, MetaData, String, Table, Text,
-    UniqueConstraint, func, true,
+    UniqueConstraint, func, false, true,
 )
 
 metadata = MetaData()
 
+# =========================================================
+#Create tables for postegres
+# =========================================================
 users = Table(
     "users",
     metadata,
@@ -71,4 +74,13 @@ bookings = Table(
     Column("student_id", Integer, ForeignKey("users.id"), nullable=False, index=True),
     Column("subject_id", Integer, ForeignKey("subjects.id"), nullable=False),
     Column("created_at", DateTime(timezone=True), nullable=False, server_default=func.now()),
+)
+
+
+password_resets = Table("password_resets", metadata,
+    Column("id", Integer, primary_key=True),
+    Column("user_id", Integer, ForeignKey("users.id"), nullable=False, index=True),
+    Column("token_hash", String(64), nullable=False, unique=True),
+    Column("expires_at", DateTime(timezone=True), nullable=False),
+    Column("used", Boolean, nullable=False, server_default=false()),
 )

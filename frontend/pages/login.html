@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body class="auth-bg">
-    
+
     <main class="auth">
         <header class="site-header">
             <div class="wrap">
@@ -30,11 +30,15 @@
                 <label for="password">Password</label>
                 <input id="password" type="password" autocomplete="current-password" maxlength="200" required>
                 <button class="btn block" type="submit">Log in</button>
+                <button class="btn block secondary" type="button" id="google-btn">Continue with Google</button>
+                <button class="btn block secondary" type="button" id="facebook-btn">Continue with Facebook</button>
+                <p class="hint center">By continuing you accept the <a href="/privacy">privacy policy</a> and <a href="/terms">terms</a>.</p>
                 <p class="msg" role="alert"></p>
-                <p class="hint center">No account yet? <a href="/register">Register</a><br>Forgot your password? <a href="/#contact">Contact us</a> and we'll reset it.</p>
+                <p class="hint center">No account yet? <a href="/register">Register</a><br><a href="javascript:void(0)" id="forgot-link">Forgot password?</a></p>
             </form>
         </div>
     </main>
     <script src="/static/script.js" defer></script>
+    <script type="module" src="/static/firebase-login.js"></script>
 </body>
 </html>

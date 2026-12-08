@@ -30,7 +30,10 @@ async def lifespan(_: FastAPI):
 app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
 
 CSP = (
-    "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; "
+    "default-src 'self'; img-src 'self' data:; style-src 'self'; "
+    "script-src 'self' https://www.gstatic.com https://apis.google.com https://cdnjs.cloudflare.com; "
+    "connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; "
+    "frame-src https://YOUR_PROJECT.firebaseapp.com https://accounts.google.com https://www.facebook.com; "
     "base-uri 'self'; form-action 'self'; frame-ancestors 'none'"
 )
 
